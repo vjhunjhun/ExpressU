@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpressU</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Posts</h1>
+    <%for(post of posts){%>
+        <div class="post_box">
+            <img src="/<%=post.prf_img%>" alt="profilepic">
+            <h3 class="user"><%=post.username%></h3>
+            <h4 class="cont"><%=post.content%></h4>
+            <a href="http://localhost:8080/posts/<%=post.id%>">See Post in Detail</a>
+            <br>
+            <a href="http://localhost:8080/posts/<%=post.id%>/edit">Edit Post</a>
+            &nbsp;&nbsp;
+            <form action="/posts/<%=post.id%>?_method=DELETE" style="display: inline;" method="post">
+                <button>Delete Post</button>
+            </form>
+        </div>
+        <%}%>
+        <br>
+        <br>
+        <a href="http://localhost:8080/posts/new">Add New Post</a>
+</body>
+</html>

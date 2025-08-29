@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Post</title>
+</head>
+<body>
+    <h3>New Post</h3>
+    <form action="/posts" method="post" enctype="multipart/form-data">
+        <input type="text" name="username" placeholder="enter your username">
+        <br>
+        <br>
+        <textarea name="content" placeholder="write your post" cols="50" rows="10"></textarea>
+        <br>
+        <br>
+        <label>Upload Image:</label>
+  <input type="file" name="image" accept="image/*" required>
+  <br>
+  <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

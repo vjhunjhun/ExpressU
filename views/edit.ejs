@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <form action="/posts/<%=reqPost.id%>?_method=PATCH" method="post">
+        <h3>@<%=reqPost.username%></h3>
+        <img src="/<%=reqPost.prf_img%>" alt="image_profile" class="image">
+        <br>
+        <br>
+        <textarea name="content" placeholder="write your post" cols="50" rows="10"><%=reqPost.content%></textarea>
+  <br>
+  <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
